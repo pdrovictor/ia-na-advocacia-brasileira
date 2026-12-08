@@ -1,0 +1,15 @@
+# Arquivos temporários e documentos locais
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Documentos jurídicos e dados locais: não publicar
+*.pdf
+*.doc
+*.docx
+*.odt
+*.xls
+*.xlsx
+*.csv
+.env
